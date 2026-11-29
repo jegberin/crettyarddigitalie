@@ -11,7 +11,7 @@ import { FragmentedVsIntegrated } from "@/components/FragmentedVsIntegrated";
 import { AnimatedTetrahedron } from "@/components/AnimatedTetrahedron";
 import { GridLines } from "@/components/GridLines";
 import { SpotlightCTA } from "@/components/SpotlightCTA";
-import project1 from "@assets/portfolio-bm-custom-furniture.webp";
+import project1 from "@assets/portfolio-crettyard-gaa.webp";
 import project2 from "@assets/portfolio-go-green-steam-clean.webp";
 import project3 from "@assets/portfolio-nurney-plant-civil.webp";
 import project4 from "@assets/portfolio-more-than-points.webp";
@@ -491,13 +491,13 @@ export default function Home() {
           </FadeIn>
           <FadeIn className="mb-10">
             <p className="text-foreground text-[15px] font-sans max-w-3xl">
-              Some of the businesses I&rsquo;ve built and supported. Most are still active clients today; one ran for nine years before the relationship naturally concluded. Either way &mdash; these are relationships, not transactions.
+              Some of the businesses and community groups I&rsquo;ve built for and still support today. These are relationships, not transactions.
             </p>
           </FadeIn>
 
           <StaggerContainer className="grid sm:grid-cols-2 lg:grid-cols-5 gap-8">
             {[
-              { href: "https://bmcustomfurniture.ie", portfolioAnchor: "/portfolio#project-bm-custom-furniture", img: project1, alt: "BM Custom Furniture bespoke fitted furniture website designed by Crettyard Digital", title: "BM Custom Furniture", url: "bmcustomfurniture.ie", desc: "9 years of service · 2016–2025 · Website, hardware, bookkeeping, all support", cta: "Visit site", ariaLabel: "Visit BM Custom Furniture website (opens in new tab)", testId: "card-project-bm" },
+              { href: "https://crettyardgaa.ie", portfolioAnchor: "/portfolio#project-crettyard-gaa", img: project1, alt: "Crettyard GAA Gaelic football club website designed by Crettyard Digital", title: "Crettyard GAA", url: "crettyardgaa.ie", desc: "Live and supported since 2026 · Website, hosting, maintenance · Proud club sponsor", cta: "Visit site", ariaLabel: "Visit Crettyard GAA club website (opens in new tab)", testId: "card-project-crettyardgaa" },
               { href: "https://gogreensteamclean.ie", portfolioAnchor: "/portfolio#project-go-green-steam-clean", img: project2, alt: "Go Green Steam Clean eco-friendly steam cleaning business website designed by Crettyard Digital", title: "Go Green Steam Clean", url: "gogreensteamclean.ie", desc: "Live and supported since 2025 · Monthly updates and support", cta: "Visit site", ariaLabel: "Visit Go Green Steam Clean website (opens in new tab)", testId: "card-project-gogreen" },
               { href: "https://nurneyplantandcivil.ie", portfolioAnchor: "/portfolio#project-nurney-plant-civil", img: project3, alt: "Nurney Plant and Civil plant hire and civil engineering website designed by Crettyard Digital", title: "Nurney Plant and Civil", url: "nurneyplantandcivil.ie", desc: "Live and supported since 2022 · Website, Microsoft 365, Wi-Fi", cta: "Visit site", ariaLabel: "Visit Nurney Plant and Civil website (opens in new tab)", testId: "card-project-nurney" },
               { href: "https://morethanpoints.ie", portfolioAnchor: "/portfolio#project-more-than-points", img: project4, alt: "More Than Points teen and parent coaching website designed by Crettyard Digital", title: "More Than Points", url: "morethanpoints.ie", desc: "Live and supported since 2026 · Ongoing support", cta: "Visit site", ariaLabel: "Visit More Than Points coaching website (opens in new tab)", testId: "card-project-morethanpoints" },

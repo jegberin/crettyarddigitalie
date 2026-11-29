@@ -1,9 +1,10 @@
 import { Link } from "wouter";
-import project1 from "@assets/portfolio-bm-custom-furniture.webp";
+import project1 from "@assets/portfolio-crettyard-gaa.webp";
 import project2 from "@assets/portfolio-go-green-steam-clean.webp";
 import project3 from "@assets/portfolio-nurney-plant-civil.webp";
 import project4 from "@assets/portfolio-more-than-points.webp";
 import project5 from "@assets/portfolio-crettyard-ie.webp";
+import sponsorBoard from "@assets/crettyard-gaa-sponsor-board.webp";
 import { Button } from "@/components/ui/button";
 import { FadeIn, StaggerContainer, StaggerItem } from "@/components/FadeIn";
 import { Quote, ArrowRight, Globe, Mail, Wifi, Star, Tag, ServerCog, Shield, BrainCircuit } from "lucide-react";
@@ -13,6 +14,12 @@ import { SpotlightCTA } from "@/components/SpotlightCTA";
 interface ProjectService {
   href: string;
   label: string;
+}
+
+interface ProjectPhoto {
+  src: string;
+  alt: string;
+  caption: string;
 }
 
 interface Project {
@@ -27,24 +34,30 @@ interface Project {
   challenge: string;
   solution: string;
   outcome: string;
+  extraPhoto?: ProjectPhoto; // optional second photo shown under the project details
 }
 
 export default function Portfolio() {
   const projects: Project[] = [
     {
-      id: "project-bm-custom-furniture",
-      title: "BM Custom Furniture",
-      url: "https://bmcustomfurniture.ie",
+      id: "project-crettyard-gaa",
+      title: "Crettyard GAA",
+      url: "https://crettyardgaa.ie",
       image: project1,
-      imageAlt: "BM Custom Furniture — bespoke fitted furniture and wall panelling website homepage",
-      industry: "Home & Interiors",
-      relationshipLine: "9 years of service · 2016–2025 · Website, hardware, bookkeeping, all support",
+      imageAlt: "Crettyard GAA — Gaelic football club website homepage for Crettyard, Co. Laois",
+      industry: "Sports Club & Community",
+      relationshipLine: "Live and supported since 2026 · Website, hosting, maintenance · Proud club sponsor",
       services: [
         { href: "/web-design", label: "Web Design" },
       ],
-      challenge: "BM Custom Furniture does outstanding work — bespoke fitted wardrobes, wall panelling, and custom cabinetry — but had no online presence to show for it. New clients came entirely through word-of-mouth, and the business was missing enquiries from homeowners searching Google for furniture makers in Carlow and Laois.",
-      solution: "Designed and built a visually rich, image-led website showcasing their craftsmanship in detail. The site included a portfolio gallery, service pages for each product category, and strong local SEO targeting Carlow, Laois, and surrounding areas, with clear calls-to-action for quote requests.",
-      outcome: "BM Custom Furniture now has a professional online presence that positions them as a credible, high-quality provider. The site generates consistent enquiries from homeowners and businesses across Carlow and Laois who found them through Google — customers who previously wouldn't have known they existed."
+      extraPhoto: {
+        src: sponsorBoard,
+        alt: "Two men standing either side of a Crettyard Digital sponsor board on the pitch-side fence at Crettyard GAA's grounds, with the stand and floodlights behind them",
+        caption: "Proud sponsor of Crettyard GAA — the Crettyard Digital board at the club's grounds in Newtown, Crettyard.",
+      },
+      challenge: "A GAA club's online life is scattered across a lot of places — Foireann for registration, Smart Lotto for the club lotto, O'Neills for club gear, Facebook and Instagram for news, and the county board's site for fixtures. Crettyard GAA needed one place where members, parents, and supporters could start: when the next match is on, how to register, where to play the lotto, and who to contact.",
+      solution: "Designed and built a club website that pulls all of it together. Fixtures and results come straight from the GAA's Foireann database and update on their own, so the site stays current without anyone at the club having to touch it. Registration, the lotto, the club shop, and match-ball sponsorship are each one click from the home page, and the club's history, teams, facilities, and safeguarding policies all have a proper home. It is privacy-first by design: the site sets no cookies, has no accounts or forms, and only loads Facebook posts if a visitor chooses to show them.",
+      outcome: "Crettyard GAA now has a single front door online. Members and parents find fixtures, results, registration, and the lotto in one place instead of hunting across half a dozen services, and the fixtures look after themselves. The site is built, hosted, and maintained locally by Crettyard Digital, so the committee has one person to contact when something needs changing. Crettyard Digital is also a proud sponsor of the club."
     },
     {
       id: "project-go-green-steam-clean",
@@ -121,7 +134,7 @@ export default function Portfolio() {
               Portfolio &mdash; Web Design, Microsoft 365 &amp; IT Case Studies for Irish Small Businesses
             </h1>
             <p className="text-xl text-foreground mb-4 leading-relaxed font-sans font-normal" data-testid="text-portfolio-intro">
-              These aren&rsquo;t projects I delivered and walked away from. Most are still active clients today. One ran for nine years before the relationship naturally concluded. Either way &mdash; these are relationships, not transactions.
+              These aren&rsquo;t projects I delivered and walked away from. Every one is live and still supported today &mdash; these are relationships, not transactions.
             </p>
             <p className="text-lg text-foreground leading-relaxed font-sans">
               Each project was built around the business&rsquo;s specific goals, customers, and location. The clients below range from Carlow and Laois to wherever the next Irish small business calls from &mdash; and the work continues for as long as it&rsquo;s the right fit.
@@ -178,6 +191,23 @@ export default function Portfolio() {
                           </Link>
                         ))}
                       </div>
+                    )}
+                    {project.extraPhoto && (
+                      <figure className="mt-6" data-testid={`figure-extra-photo-${index}`}>
+                        <div className="rounded-2xl overflow-hidden shadow-md">
+                          <img
+                            src={project.extraPhoto.src}
+                            alt={project.extraPhoto.alt}
+                            className="w-full h-auto"
+                            width="960"
+                            height="540"
+                            loading="lazy"
+                          />
+                        </div>
+                        <figcaption className="mt-3 text-[13px] text-muted-foreground font-sans leading-relaxed">
+                          {project.extraPhoto.caption}
+                        </figcaption>
+                      </figure>
                     )}
                   </div>
                   <div className="w-full md:w-1/2">
@@ -243,7 +273,6 @@ export default function Portfolio() {
                   quote: "Joey built us a website that actually looks as good as the furniture we make. Within weeks of launching, we were getting enquiries from people who found us on Google — that never happened before. Brilliant service, no messing.",
                   name: "Barry",
                   business: "BM Custom Furniture",
-                  projectId: "project-bm-custom-furniture",
                 },
                 {
                   quote: "I had no website and no idea where to start. Joey made the whole thing painless — explained everything in plain English and delivered a site that brings in new bookings every week. Best investment I've made in my business.",
@@ -270,9 +299,11 @@ export default function Portfolio() {
                   <div className="mt-auto">
                     <p className="font-headline font-bold text-sm text-foreground" data-testid={`text-testimonial-name-${i + 1}`}>{testimonial.name}</p>
                     <p className="text-foreground text-sm mb-3">{testimonial.business}</p>
-                    <a href={`#${testimonial.projectId}`} className="text-accent text-xs font-headline font-bold inline-flex items-center hover:text-primary transition-colors" data-testid={`link-testimonial-to-project-${i + 1}`}>
-                      See the case study <ArrowRight className="w-3 h-3 ml-1" />
-                    </a>
+                    {testimonial.projectId && (
+                      <a href={`#${testimonial.projectId}`} className="text-accent text-xs font-headline font-bold inline-flex items-center hover:text-primary transition-colors" data-testid={`link-testimonial-to-project-${i + 1}`}>
+                        See the case study <ArrowRight className="w-3 h-3 ml-1" />
+                      </a>
+                    )}
                   </div>
                 </div>
               ))}

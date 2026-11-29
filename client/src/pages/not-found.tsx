@@ -21,7 +21,7 @@ const quickLinks = [
     href: "/portfolio",
     icon: Briefcase,
     title: "Portfolio",
-    desc: "Real client work \u2014 BM Custom Furniture, Nurney Plant and Civil, and more.",
+    desc: "Real client work \u2014 Nurney Plant and Civil, Crettyard GAA, and more.",
   },
   {
     href: "/how-it-works",

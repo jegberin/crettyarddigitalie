@@ -246,7 +246,7 @@ export function AboutPageSchema() {
 
 export function PortfolioSchema() {
   const projects = [
-    { id: "project-bm-custom-furniture", name: "BM Custom Furniture", url: "https://bmcustomfurniture.ie", description: "Bespoke fitted furniture and wall panelling website with strong local SEO for Carlow and Laois." },
+    { id: "project-crettyard-gaa", name: "Crettyard GAA", url: "https://crettyardgaa.ie", description: "Club website for Crettyard GAA (Co. Laois) with fixtures and results that update automatically from the GAA's Foireann database, membership, lotto, and sponsorship links, and a privacy-first, cookie-free build." },
     { id: "project-go-green-steam-clean", name: "Go Green Steam Clean", url: "https://gogreensteamclean.ie", description: "Eco-friendly steam cleaning website with conversion-optimised booking CTAs." },
     { id: "project-nurney-plant-civil", name: "Nurney Plant and Civil", url: "https://nurneyplantandcivil.ie", description: "Integrated IT setup: corporate website, Microsoft 365, and business-grade Wi-Fi for a plant hire and civil engineering firm in County Carlow." },
     { id: "project-more-than-points", name: "More Than Points", url: "https://morethanpoints.ie", description: "Teen and parent coaching website with empathetic, trust-building copy and clear service structure." },

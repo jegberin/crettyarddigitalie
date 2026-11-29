@@ -140,19 +140,18 @@ export default function Trades() {
 
           <StaggerContainer className="grid md:grid-cols-2 gap-8">
             <StaggerItem>
-              <Link href="/portfolio#project-bm-custom-furniture" className="block bg-[#f3f4f5] p-7 rounded-2xl card-hover group">
+              <div className="bg-[#f3f4f5] p-7 rounded-2xl h-full">
                 <h3 className="text-lg mb-2">BM Custom Furniture &mdash; Carlow</h3>
                 <p className="text-foreground text-[15px] font-sans mb-3">Bespoke furniture maker. No website, no online enquiries. I built a portfolio-led website with local SEO. Within weeks, Google was sending enquiries from customers who&rsquo;d never heard of them.</p>
                 <div className="flex items-start gap-2 mb-4">
                   <Quote className="text-accent shrink-0 mt-1" size={16} />
                   <p className="text-foreground text-sm font-sans italic">&ldquo;Within weeks of launching, we were getting enquiries from people who found us on Google &mdash; that never happened before.&rdquo;</p>
                 </div>
-                <p className="text-xs text-muted-foreground font-headline font-bold mb-3">Barry, BM Custom Furniture</p>
-                <span className="text-accent text-sm font-headline font-bold inline-flex items-center">Read the case study <ArrowRight size={14} className="ml-1 group-hover:translate-x-0.5 transition-transform" /></span>
-              </Link>
+                <p className="text-xs text-muted-foreground font-headline font-bold">Barry, BM Custom Furniture</p>
+              </div>
             </StaggerItem>
             <StaggerItem>
-              <Link href="/portfolio#project-nurney-plant-civil" className="block bg-[#f3f4f5] p-7 rounded-2xl card-hover group">
+              <Link href="/portfolio#project-nurney-plant-civil" className="block bg-[#f3f4f5] p-7 rounded-2xl card-hover group h-full">
                 <h3 className="text-lg mb-2">Nurney Plant and Civil &mdash; Carlow</h3>
                 <p className="text-foreground text-[15px] font-sans mb-3">Plant hire and civil engineering. I handled the lot &mdash; website, Microsoft 365, and Wi-Fi across the premises. Professional email between office and site, and a website that wins contracts.</p>
                 <div className="flex items-start gap-2 mb-4">

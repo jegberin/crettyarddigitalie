@@ -288,7 +288,7 @@ export default function HowItWorks() {
               { href: "/pricing", title: "Pricing", desc: "Predictable subscriptions for Microsoft 365 and managed IT, plus fixed-price web design. Specialist services quoted on request." },
               { href: "/web-design", title: "Web Design", desc: "4-week site builds from discovery to launch, care plan included." },
               { href: "/microsoft-365", title: "Microsoft 365", desc: "Email, Teams, Teams Phone, OneDrive, and Copilot readiness." },
-              { href: "/portfolio", title: "Portfolio", desc: "Real projects with client testimonials \u2014 BM Custom Furniture, Nurney Plant and Civil, and more." },
+              { href: "/portfolio", title: "Portfolio", desc: "Real projects with client testimonials \u2014 Nurney Plant and Civil, Crettyard GAA, and more." },
             ].map((item) => (
               <StaggerItem key={item.href}>
                 <Link href={item.href}>

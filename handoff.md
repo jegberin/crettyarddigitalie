@@ -6,6 +6,11 @@ Read this first every new session. It's the fastest path from cold start to prod
 
 ---
 
+## Recently shipped (2026-11-29)
+
+- **Crettyard GAA replaces BM Custom Furniture in the project showcases** — Home "Featured Projects" (slot 1) and the Portfolio case studies (first entry, anchor `#project-crettyard-gaa`) now feature [crettyardgaa.ie](https://crettyardgaa.ie): the club site built, hosted and maintained by Crettyard Digital (fixtures/results pulled from the GAA's Foireann database, cookie-free, no forms). Crettyard Digital is also **a sponsor of the club** — the pitch-side sponsor-board photo (`attached_assets/crettyard-gaa-sponsor-board.webp`) sits inside the GAA case study via the new optional `extraPhoto` field on `Project` in [Portfolio.tsx](client/src/pages/Portfolio.tsx). `PortfolioSchema` in SEO.tsx and the "…Nurney Plant and Civil, Crettyard GAA, and more" name-lists (How It Works, 404) updated to match. "Live and supported since 2026" was inferred from the club site (© 2026, photos dated 2026) — correct it if Joey says otherwise.
+- **BM mentions deliberately left in place (Joey only asked for "the examples" — his call whether these go too):** Barry's testimonial (Portfolio "What Clients Say", About, Web Design, `/web-design-laois`, review structured data in SEO.tsx), the BM proof blurbs on Trades and `/web-design-carlow` (now unlinked, because the case study they pointed to no longer exists), and the unnamed "longest single client relationship ran nine years" line (About "Built to Stay", Web Design FAQ + its FAQ schema in App.tsx). The "one ran for nine years" sentence was removed from the Home and Portfolio intros because it referred to a project that is no longer shown there.
+
 ## Recently shipped (2026-05-07 — single day)
 
 A multi-strand workstream landed today across positioning, pricing, and infrastructure. Future sessions don't need the in-progress detail — `git log --oneline` is the audit trail. High-level summary so you don't re-propose work that's already done:
@@ -19,8 +24,9 @@ A multi-strand workstream landed today across positioning, pricing, and infrastr
 
 These live in memory (`joey_bio_reference.md`) and will autoload, but for fast reference:
 - **26 IT certs** (7 Microsoft · 4 Intel · 2 AWS · 9 Dell · 3 VMware · 1 Cisco)
-- **Longest single relationship: 9 years** (BM Custom Furniture, 2016–2025, completed). **Longest active: ~4 years** (Nurney Plant and Civil, since 2022).
-- **Portfolio header** acknowledges BM ended: *"Most are still active clients today. One ran for nine years before the relationship naturally concluded."*
+- **Longest single relationship: 9 years** (BM Custom Furniture, 2016–2025, completed) — still stated, unnamed, on About + the Web Design FAQ. BM itself was removed from the project showcases on 2026-11-29. **Longest active: ~4 years** (Nurney Plant and Civil, since 2022).
+- **Showcase intros** (Home "Featured Projects", Portfolio header) no longer mention the nine-year relationship. Current Portfolio wording: *"Every one is live and still supported today — these are relationships, not transactions."*
+- **Crettyard GAA** — Crettyard Digital is *a* sponsor of the club, not *the* club sponsor (per the club's own site that is Sammy Kelly Builders). Say "proud sponsor of Crettyard GAA" / "proud club sponsor", never "the club sponsor". The people in the sponsor-board photo are not named anywhere on the site.
 - **Cover arrangements** → never mentioned.
 - **"Limited new clients per quarter"** → never claimed; soft variant *"capacity assessed against scope"* is fine.
 - **Joey role titles when surfaced**: Senior Solution Engineer at Microsoft · Infrastructure and Platforms Manager at Intel · Senior System Engineer at Dell EMC.
@@ -79,7 +85,7 @@ Push to `main` triggers Cloudflare Workers Builds → site is live in ~1–2 min
 
 ### Commit message style
 
-Conventional-ish prefixes (`fix:`, `feat:`, `chore:`, `blog:`, `ci:`, `refactor:`, `docs:`) but not strict. Short imperative summary on the first line. Multi-line body for non-trivial commits. Trailers always include `Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>`.
+Conventional-ish prefixes (`fix:`, `feat:`, `chore:`, `blog:`, `ci:`, `refactor:`, `docs:`) but not strict. Short imperative summary on the first line. Multi-line body for non-trivial commits. End commit messages with a `Co-Authored-By:` trailer naming the Claude model that did the work (e.g. `Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>`).
 
 ### Files to never auto-commit
 

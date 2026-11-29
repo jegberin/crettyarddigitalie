@@ -279,14 +279,13 @@ export default function About() {
             <span className="eyebrow mb-5 inline-block">What Clients Say</span>
             <h2 className="text-3xl mb-8">Real Words From Real Clients</h2>
             <div className="grid md:grid-cols-2 gap-6">
-              <Link href="/portfolio#project-bm-custom-furniture" className="block bg-[#f3f4f5] p-7 rounded-2xl card-hover group" data-testid="card-testimonial-barry">
+              <div className="bg-[#f3f4f5] p-7 rounded-2xl" data-testid="card-testimonial-barry">
                 <p className="text-foreground text-[15px] leading-relaxed font-sans italic mb-4">
                   &ldquo;Joey built us a website that actually looks as good as the furniture we make. Within weeks of launching, we were getting enquiries from people who found us on Google &mdash; that never happened before.&rdquo;
                 </p>
                 <p className="font-headline font-bold text-primary text-sm">Barry &mdash; BM Custom Furniture</p>
-                <p className="text-xs text-muted-foreground mb-3">Carlow/Laois border</p>
-                <span className="text-accent text-sm font-headline font-bold inline-flex items-center">Read the case study <ArrowRight size={14} className="ml-1 group-hover:translate-x-0.5 transition-transform" /></span>
-              </Link>
+                <p className="text-xs text-muted-foreground">Carlow/Laois border</p>
+              </div>
               <Link href="/portfolio#project-nurney-plant-civil" className="block bg-[#f3f4f5] p-7 rounded-2xl card-hover group" data-testid="card-testimonial-brian">
                 <p className="text-foreground text-[15px] leading-relaxed font-sans italic mb-4">
                   &ldquo;Joey did the lot for us &mdash; a professional website, Microsoft 365 so we have proper email between the office and the lads on site, and sorted our Wi-Fi so it works in every room. Can&rsquo;t recommend him enough.&rdquo;

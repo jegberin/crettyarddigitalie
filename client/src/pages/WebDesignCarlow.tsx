@@ -80,21 +80,18 @@ export default function WebDesignCarlow() {
 
           <StaggerContainer className="grid md:grid-cols-2 gap-8">
             <StaggerItem>
-              <div className="bg-white p-7 rounded-2xl shadow-sm">
+              <div className="bg-white p-7 rounded-2xl shadow-sm h-full">
                 <h3 className="text-lg mb-3">BM Custom Furniture</h3>
                 <p className="text-foreground text-[15px] font-sans mb-3">Barry makes stunning bespoke furniture &mdash; fitted wardrobes, wall panelling, custom cabinetry &mdash; but had no website. Zero Google visibility. I built a portfolio-led site with targeted local SEO.</p>
                 <div className="flex items-start gap-2 mb-3">
                   <Quote className="text-accent shrink-0 mt-1" size={16} />
                   <p className="text-foreground text-sm font-sans italic">"Within weeks, we were getting enquiries from people who found us on Google."</p>
                 </div>
-                <p className="text-xs text-muted-foreground font-headline font-bold mb-3">Barry &mdash; Carlow/Laois border</p>
-                <Link href="/portfolio#project-bm-custom-furniture" className="text-accent font-headline font-bold inline-flex items-center text-sm hover:text-primary transition-colors">
-                  View full case study <ArrowRight size={14} className="ml-1" />
-                </Link>
+                <p className="text-xs text-muted-foreground font-headline font-bold">Barry &mdash; Carlow/Laois border</p>
               </div>
             </StaggerItem>
             <StaggerItem>
-              <div className="bg-white p-7 rounded-2xl shadow-sm">
+              <div className="bg-white p-7 rounded-2xl shadow-sm h-full">
                 <h3 className="text-lg mb-3">Nurney Plant and Civil</h3>
                 <p className="text-foreground text-[15px] font-sans mb-3">Brian runs a substantial plant hire and civil engineering operation near Carlow. I built the website, set up <Link href="/microsoft-365" className="text-accent hover:underline">Microsoft 365</Link> for office-to-site email, and installed Wi-Fi across the premises.</p>
                 <div className="flex items-start gap-2 mb-3">
