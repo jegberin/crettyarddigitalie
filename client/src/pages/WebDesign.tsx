@@ -311,20 +311,7 @@ export default function WebDesign() {
               <p className="text-foreground font-sans max-w-2xl mx-auto">Don&rsquo;t just take my word for it &mdash; here&rsquo;s what recent clients have to say.</p>
             </FadeIn>
 
-            <StaggerContainer className="grid md:grid-cols-3 gap-6">
-              <StaggerItem>
-                <div className="bg-[#f3f4f5] p-7 rounded-2xl h-full flex flex-col" data-testid="testimonial-barry">
-                  <Quote className="text-accent shrink-0 mb-4" size={24} />
-                  <p className="text-foreground text-[15px] leading-relaxed font-sans italic mb-5 flex-grow">
-                    &ldquo;Joey built us a website that actually looks as good as the furniture we make. Within weeks of launching, we were getting enquiries from people who found us on Google &mdash; that never happened before. Brilliant service, no messing.&rdquo;
-                  </p>
-                  <div>
-                    <p className="font-headline font-bold text-primary">Barry</p>
-                    <p className="text-sm text-muted-foreground">BM Custom Furniture</p>
-                  </div>
-                </div>
-              </StaggerItem>
-
+            <StaggerContainer className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
               <StaggerItem>
                 <div className="bg-[#f3f4f5] p-7 rounded-2xl h-full flex flex-col" data-testid="testimonial-darren">
                   <Quote className="text-accent shrink-0 mb-4" size={24} />
@@ -574,7 +561,7 @@ export default function WebDesign() {
                 { id: "wd-faq-5", q: "Do you help with SEO and Google rankings?", a: "Yes. Every site includes on-page SEO targeting your local search terms. I also provide Google Business Profile guidance to help you rank in local map results." },
                 { id: "wd-faq-6", q: "Can I use a government grant to pay for my website?", a: "Partially, and only in specific cases. The Grow Digital Voucher (replaced the Trading Online Voucher in Dec 2024) doesn\u2019t fund bespoke WordPress builds \u2014 but subscription platforms (Shopify, Squarespace) and related new software (M365, CRM, e-commerce tools) may qualify for 50% funding up to \u20ac5,000. You must complete a free Digital for Business consultation first, then apply through your LEO. I provide scheme-compliant quotes to support your claim." },
                 { id: "wd-faq-7", q: "I already have a website but it\u2019s outdated \u2014 can you help?", a: "Absolutely. I regularly redesign and rebuild existing websites. Whether your current site isn\u2019t mobile-friendly, loads slowly, or isn\u2019t bringing in enquiries, I can give it a modern rebuild with proper SEO, compliance, and a conversion-focused design." },
-                { id: "wd-faq-8", q: "Will you still be there if something breaks in two years?", a: "Yes. Care plans and managed IT are how the business is set up \u2014 recurring relationships are the main work, not the exception. My longest single client relationship ran nine years before naturally concluding; my longest active client relationship is going on four years and counting. Documentation, credentials, and runbooks are written down \u2014 continuity is built into the operating model." },
+                { id: "wd-faq-8", q: "Will you still be there if something breaks in two years?", a: "Yes. Care plans and managed IT are how the business is set up \u2014 recurring relationships are the main work, not the exception. My longest active client relationship is going on four years and counting. Documentation, credentials, and runbooks are written down \u2014 continuity is built into the operating model." },
                 { id: "wd-faq-9", q: "Why not just hire a cheaper website studio?", a: "If all you need is a one-page brochure site that nobody will maintain, a cheaper option is fine. If you need a website that ranks, complies, integrates with your email and IT, and has someone available in two years to fix what breaks \u2014 a website studio is not the right fit and a Crettyard Digital site is. Genuine answer either way \u2014 I\u2019ll tell you which I think you need." },
               ].map((faq) => (
                 <AccordionItem key={faq.id} value={faq.id} className="border border-gray-100 rounded-xl px-6">

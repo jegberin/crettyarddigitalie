@@ -22,14 +22,14 @@ export default function WebDesignCarlow() {
                 Web Design for Carlow Businesses &mdash; Built by a Neighbour, Not a Dublin Agency
               </h1>
               <p className="text-lg md:text-xl text-white/80 mb-8">
-                I'm based in Crettyard &mdash; five minutes from the Carlow border. When I build a website for a Carlow business, I understand the local economy, I know the towns (Carlow town, Tullow, Muinebheag/Bagenalstown, Borris, Leighlinbridge), and I can meet you face-to-face. Two of my most successful projects &mdash; BM Custom Furniture and Nurney Plant and Civil &mdash; are Carlow businesses.
+                I'm based in Crettyard &mdash; five minutes from the Carlow border. When I build a website for a Carlow business, I understand the local economy, I know the towns (Carlow town, Tullow, Muinebheag/Bagenalstown, Borris, Leighlinbridge), and I can meet you face-to-face. One of my most successful projects &mdash; Nurney Plant and Civil &mdash; is a Carlow business.
               </p>
               <div className="flex flex-wrap gap-3">
                 <Link href="/contact#send-message">
                   <Button size="lg">Get a Free Quote</Button>
                 </Link>
-                <Link href="/portfolio">
-                  <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">See Carlow Projects &rarr;</Button>
+                <Link href="/portfolio#project-nurney-plant-civil">
+                  <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">See a Carlow Project &rarr;</Button>
                 </Link>
               </div>
             </FadeIn>
@@ -64,7 +64,7 @@ export default function WebDesignCarlow() {
               The construction and trades sector is particularly strong in Carlow &mdash; plant hire, civil engineering, carpentry, plumbing, and electrical work. These businesses win work through reputation, but reputation alone doesn't appear on Google. When a homeowner searches "carpenter Carlow" or a main contractor looks up a subcontractor before awarding work, what they find (or don't find) matters.
             </p>
             <p className="text-foreground text-[15px] leading-relaxed font-sans font-bold">
-              I've already helped Carlow businesses solve this exact problem. Here are two of them.
+              I've already helped a Carlow business solve this exact problem. Here's what that looked like.
             </p>
           </FadeIn>
         </div>
@@ -75,21 +75,10 @@ export default function WebDesignCarlow() {
         <div className="container mx-auto px-4 max-w-4xl">
           <FadeIn className="text-center mb-10">
             <span className="eyebrow mb-5 inline-block">Carlow Results</span>
-            <h2 className="text-2xl">What I've Built for Carlow Businesses</h2>
+            <h2 className="text-2xl">What I've Built in Carlow</h2>
           </FadeIn>
 
-          <StaggerContainer className="grid md:grid-cols-2 gap-8">
-            <StaggerItem>
-              <div className="bg-white p-7 rounded-2xl shadow-sm h-full">
-                <h3 className="text-lg mb-3">BM Custom Furniture</h3>
-                <p className="text-foreground text-[15px] font-sans mb-3">Barry makes stunning bespoke furniture &mdash; fitted wardrobes, wall panelling, custom cabinetry &mdash; but had no website. Zero Google visibility. I built a portfolio-led site with targeted local SEO.</p>
-                <div className="flex items-start gap-2 mb-3">
-                  <Quote className="text-accent shrink-0 mt-1" size={16} />
-                  <p className="text-foreground text-sm font-sans italic">"Within weeks, we were getting enquiries from people who found us on Google."</p>
-                </div>
-                <p className="text-xs text-muted-foreground font-headline font-bold">Barry &mdash; Carlow/Laois border</p>
-              </div>
-            </StaggerItem>
+          <StaggerContainer className="max-w-2xl mx-auto">
             <StaggerItem>
               <div className="bg-white p-7 rounded-2xl shadow-sm h-full">
                 <h3 className="text-lg mb-3">Nurney Plant and Civil</h3>
@@ -149,7 +138,7 @@ export default function WebDesignCarlow() {
               { icon: MapPin, title: "I'm 5 Minutes Away", desc: "Based in Crettyard on the Laois-Carlow border. Face-to-face meetings, on-site visits, same-day response." },
               { icon: Wrench, title: "I Know the Carlow Market", desc: "I've worked with Carlow trades, construction firms, and service businesses. I understand the local economy and what drives enquiries." },
               { icon: Search, title: "Local SEO Expertise", desc: "I know which Carlow search terms have volume and competition. I build your site to target the terms that actually bring in work." },
-              { icon: TrendingUp, title: "Proven Carlow Results", desc: "BM Custom Furniture and Nurney Plant and Civil are real Carlow businesses getting real results from websites I built." },
+              { icon: TrendingUp, title: "Proven Carlow Results", desc: "Nurney Plant and Civil is a real Carlow business getting real results from the website I built." },
             ].map((item, i) => (
               <StaggerItem key={i}>
                 <div className="bg-white p-6 rounded-2xl card-hover">
@@ -261,11 +250,11 @@ export default function WebDesignCarlow() {
       <SpotlightCTA
         eyebrow="Based in Carlow?"
         heading="Join the Carlow Businesses Already Getting Results"
-        subtext="BM Custom Furniture and Nurney Plant and Civil started with a free consultation. Book yours and I'll show you what's possible for your business."
+        subtext="Nurney Plant and Civil started with a free consultation. Book yours and I'll show you what's possible for your business."
         primaryText="Get a Free Quote"
         primaryHref="/contact#send-message"
-        secondaryText="View Carlow Projects"
-        secondaryHref="/portfolio"
+        secondaryText="View a Carlow Project"
+        secondaryHref="/portfolio#project-nurney-plant-civil"
       />
     </div>
   );

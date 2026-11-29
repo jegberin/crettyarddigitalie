@@ -267,13 +267,8 @@ export default function Portfolio() {
             <p className="text-foreground mb-10 text-lg font-sans">
               Don't just take my word for it — here's what recent clients have to say.
             </p>
-            <div className="grid md:grid-cols-3 gap-6">
+            <div className="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto">
               {[
-                {
-                  quote: "Joey built us a website that actually looks as good as the furniture we make. Within weeks of launching, we were getting enquiries from people who found us on Google — that never happened before. Brilliant service, no messing.",
-                  name: "Barry",
-                  business: "BM Custom Furniture",
-                },
                 {
                   quote: "I had no website and no idea where to start. Joey made the whole thing painless — explained everything in plain English and delivered a site that brings in new bookings every week. Best investment I've made in my business.",
                   name: "Darren",
@@ -299,11 +294,9 @@ export default function Portfolio() {
                   <div className="mt-auto">
                     <p className="font-headline font-bold text-sm text-foreground" data-testid={`text-testimonial-name-${i + 1}`}>{testimonial.name}</p>
                     <p className="text-foreground text-sm mb-3">{testimonial.business}</p>
-                    {testimonial.projectId && (
-                      <a href={`#${testimonial.projectId}`} className="text-accent text-xs font-headline font-bold inline-flex items-center hover:text-primary transition-colors" data-testid={`link-testimonial-to-project-${i + 1}`}>
-                        See the case study <ArrowRight className="w-3 h-3 ml-1" />
-                      </a>
-                    )}
+                    <a href={`#${testimonial.projectId}`} className="text-accent text-xs font-headline font-bold inline-flex items-center hover:text-primary transition-colors" data-testid={`link-testimonial-to-project-${i + 1}`}>
+                      See the case study <ArrowRight className="w-3 h-3 ml-1" />
+                    </a>
                   </div>
                 </div>
               ))}

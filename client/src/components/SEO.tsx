@@ -254,7 +254,6 @@ export function PortfolioSchema() {
   ];
 
   const reviews = [
-    { author: "Barry", business: "BM Custom Furniture", rating: 5, text: "Joey built us a website that actually looks as good as the furniture we make. Within weeks of launching, we were getting enquiries from people who found us on Google \u2014 that never happened before. Brilliant service, no messing." },
     { author: "Darren", business: "Go Green Steam Clean", rating: 5, text: "I had no website and no idea where to start. Joey made the whole thing painless \u2014 explained everything in plain English and delivered a site that brings in new bookings every week. Best investment I've made in my business." },
     { author: "Brian", business: "Nurney Plant and Civil", rating: 5, text: "Joey did the lot for us \u2014 a professional website, Microsoft 365 so we have proper email between the office and the lads on site, and sorted our Wi-Fi so it works in every room. Can't recommend him enough." },
   ];

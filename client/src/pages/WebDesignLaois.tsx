@@ -1,6 +1,6 @@
 ﻿import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, BadgeEuro, Quote, Search } from "lucide-react";
+import { ArrowRight, BadgeEuro, Search } from "lucide-react";
 import { FadeIn, StaggerContainer, StaggerItem } from "@/components/FadeIn";
 import { GridLines } from "@/components/GridLines";
 import { SpotlightCTA } from "@/components/SpotlightCTA";
@@ -151,18 +151,14 @@ export default function WebDesignLaois() {
 
           {/* Proof block */}
           <FadeIn className="mb-14">
-            <div className="bg-[#f3f4f5] p-7 rounded-2xl">
-              <div className="flex items-start gap-4">
-                <Quote className="text-accent shrink-0 mt-1" size={24} />
-                <div>
-                  <p className="text-foreground text-[15px] font-sans italic mb-3">
-                    "Joey built us a website that actually looks as good as the furniture we make. Within weeks of launching, we were getting enquiries from people who found us on Google &mdash; that never happened before."
-                  </p>
-                  <p className="text-sm font-headline font-bold text-primary">Barry, BM Custom Furniture &mdash; Laois/Carlow border</p>
-                  <p className="text-xs text-muted-foreground">No website &rarr; professional site &rarr; Google enquiries within 3 weeks</p>
-                </div>
-              </div>
-            </div>
+            <Link href="/portfolio#project-crettyard-gaa" className="block bg-[#f3f4f5] p-7 rounded-2xl card-hover group" data-testid="card-proof-crettyard-gaa">
+              <p className="text-[13px] font-headline font-bold uppercase tracking-wider text-accent mb-2">Built in Laois, for Laois</p>
+              <p className="text-foreground text-[15px] font-sans mb-3">
+                Crettyard GAA&rsquo;s club website is one of mine. Fixtures and results update on their own from the GAA&rsquo;s Foireann database, and registration, the lotto, and the club shop are each one click from the home page. Built, hosted, and maintained locally.
+              </p>
+              <p className="text-sm font-headline font-bold text-primary mb-3">Crettyard GAA &mdash; Newtown, Crettyard, Co. Laois</p>
+              <span className="text-accent text-sm font-headline font-bold inline-flex items-center">Read the case study <ArrowRight size={14} className="ml-1 group-hover:translate-x-0.5 transition-transform" /></span>
+            </Link>
           </FadeIn>
 
           {/* Grant + pricing */}

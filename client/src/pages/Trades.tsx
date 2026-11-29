@@ -135,21 +135,10 @@ export default function Trades() {
         <div className="container mx-auto px-4 max-w-4xl">
           <FadeIn className="text-center mb-10">
             <span className="eyebrow mb-5 inline-block">Real Results</span>
-            <h2 className="text-3xl">Tradespeople I've Helped</h2>
+            <h2 className="text-3xl">Trade and Service Businesses I've Helped</h2>
           </FadeIn>
 
           <StaggerContainer className="grid md:grid-cols-2 gap-8">
-            <StaggerItem>
-              <div className="bg-[#f3f4f5] p-7 rounded-2xl h-full">
-                <h3 className="text-lg mb-2">BM Custom Furniture &mdash; Carlow</h3>
-                <p className="text-foreground text-[15px] font-sans mb-3">Bespoke furniture maker. No website, no online enquiries. I built a portfolio-led website with local SEO. Within weeks, Google was sending enquiries from customers who&rsquo;d never heard of them.</p>
-                <div className="flex items-start gap-2 mb-4">
-                  <Quote className="text-accent shrink-0 mt-1" size={16} />
-                  <p className="text-foreground text-sm font-sans italic">&ldquo;Within weeks of launching, we were getting enquiries from people who found us on Google &mdash; that never happened before.&rdquo;</p>
-                </div>
-                <p className="text-xs text-muted-foreground font-headline font-bold">Barry, BM Custom Furniture</p>
-              </div>
-            </StaggerItem>
             <StaggerItem>
               <Link href="/portfolio#project-nurney-plant-civil" className="block bg-[#f3f4f5] p-7 rounded-2xl card-hover group h-full">
                 <h3 className="text-lg mb-2">Nurney Plant and Civil &mdash; Carlow</h3>
@@ -159,6 +148,18 @@ export default function Trades() {
                   <p className="text-foreground text-sm font-sans italic">&ldquo;Joey did the lot for us. Can&rsquo;t recommend him enough.&rdquo;</p>
                 </div>
                 <p className="text-xs text-muted-foreground font-headline font-bold mb-3">Brian, Nurney Plant and Civil</p>
+                <span className="text-accent text-sm font-headline font-bold inline-flex items-center">Read the case study <ArrowRight size={14} className="ml-1 group-hover:translate-x-0.5 transition-transform" /></span>
+              </Link>
+            </StaggerItem>
+            <StaggerItem>
+              <Link href="/portfolio#project-go-green-steam-clean" className="block bg-[#f3f4f5] p-7 rounded-2xl card-hover group h-full">
+                <h3 className="text-lg mb-2">Go Green Steam Clean &mdash; Midlands</h3>
+                <p className="text-foreground text-[15px] font-sans mb-3">Eco-friendly steam cleaning. No website, invisible to customers searching Google for a local cleaner. I built a service-focused website with local SEO and clear booking calls-to-action.</p>
+                <div className="flex items-start gap-2 mb-4">
+                  <Quote className="text-accent shrink-0 mt-1" size={16} />
+                  <p className="text-foreground text-sm font-sans italic">&ldquo;I had no website and no idea where to start. Joey made the whole thing painless.&rdquo;</p>
+                </div>
+                <p className="text-xs text-muted-foreground font-headline font-bold mb-3">Darren, Go Green Steam Clean</p>
                 <span className="text-accent text-sm font-headline font-bold inline-flex items-center">Read the case study <ArrowRight size={14} className="ml-1 group-hover:translate-x-0.5 transition-transform" /></span>
               </Link>
             </StaggerItem>
